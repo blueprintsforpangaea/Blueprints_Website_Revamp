@@ -7,6 +7,16 @@
 
 export const PRESS_ITEMS = [
   {
+    id: 'rtbc-gen-z-medical-supplies',
+    outlet: 'Reasons to be Cheerful',
+    headline: 'Gen Z Is Rescuing Millions in Medical Supplies',
+    byline: 'Anika Nayak',
+    date: '2026',
+    excerpt:
+      'Michigan Medicine drops off surplus pallets about every two weeks, and Blueprints handles everything from local hand-offs to ocean-freight shipments.',
+    url: 'https://reasonstobecheerful.world/gen-z-is-rescuing-millions-in-medical-supplies/',
+  },
+  {
     id: 'pursuit-medical-waste',
     outlet: 'The Pursuit · U-M School of Public Health',
     headline: 'Where healthcare and sustainability intersect: The fight against medical waste',
