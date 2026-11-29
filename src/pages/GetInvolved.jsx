@@ -15,7 +15,7 @@ import {
   CHAPTER_GOOGLE_FORM_URL,
 } from '../data/involvement.js';
 import { ORG } from '../data/site.js';
-import { RECRUITMENT } from '../data/recruitment.js';
+import Recruitment from '../components/sections/Recruitment.jsx';
 
 const pathway = (id) => PATHWAYS.find((p) => p.id === id);
 const volunteer = pathway('volunteer');
@@ -145,15 +145,11 @@ export default function GetInvolved() {
           <div className="split split--top">
             <Reveal className="prose">
               <h2 className="section-title">Join headquarters at U-M</h2>
-              <p className="recruit__status">For University of Michigan students only.</p>
               <p>
                 Members join one of our departments and contribute to the work of all of them.
                 Recruitment runs each semester at the University of Michigan.
               </p>
               <div className="btn-row">
-                <Link to="/chapters/umich#recruitment" className="btn btn--dark">
-                  {RECRUITMENT.term} recruitment dates
-                </Link>
                 <Link to="/mission" className="link-arrow">
                   Read about the departments <span className="arrow">→</span>
                 </Link>
@@ -163,6 +159,9 @@ export default function GetInvolved() {
               <h3 className="label">Common questions</h3>
               <Faq items={MEMBER_FAQ} />
             </Reveal>
+          </div>
+          <div className="chapter-recruit">
+            <Recruitment />
           </div>
         </div>
       </section>

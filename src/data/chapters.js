@@ -102,7 +102,7 @@ export const CHAPTERS = [
     email: 'blueprintsforpangaea-usc@b4pglobal.org',
     instagram: 'blueprints4pangaea_usc',
     blurb:
-      'The USC chapter sends surplus medical supplies to underserved communities in Los Angeles and overseas.',
+      'The USC chapter sends surplus medical supplies to underserved communities in Los Angeles and overseas. During the 2025 LA wildfires, members handed out N95 masks.',
     highlight:
       'July 2025 Nigeria shipment: more than 60 pallets of medical supplies, PPE, and sanitary products valued at over $573,000.',
     partners: ['Keck Medicine of USC', 'Connect With Africa', 'Claris Health', 'Shelter Partnership'],
@@ -149,7 +149,7 @@ export const CHAPTERS = [
     email: 'blueprintsforpangaea.umiami@gmail.com',
     instagram: 'blueprints4pangaea_umiami',
     blurb:
-      'The Miami Medical School chapter has two primary aims: to establish partnerships with health systems and organize medical supply shipments, and to conduct donation drives.',
+      'The first Blueprints chapter at a medical school. It sets up supply shipments with health systems and runs donation drives, and shipped surgical kits to the Caribbean and South America in 2024.',
     partners: [
       'UM Miller School of Medicine Global Institute of Community Health & Development',
     ],

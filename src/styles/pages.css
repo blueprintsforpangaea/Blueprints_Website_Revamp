@@ -573,6 +573,7 @@ button.choose__card:hover { border-color: var(--c-navy); transform: translateY(-
 /* U-M chapter page: this semester's recruitment. */
 .chapter-recruit { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
 .chapter-recruit .recruit { margin-top: 1.25rem; }
+.chapter-recruit > p { margin: 0.5rem 0 0.75rem; }
 /* Donate: the page title stands on its own, and the total is labelled. */
 .donate-band__title { font-size: clamp(2.4rem, 5vw, 3.5rem); color: var(--c-white); font-weight: 800; margin-bottom: 1.75rem; }
 .donate-band__intro { display: flex; flex-direction: column; }

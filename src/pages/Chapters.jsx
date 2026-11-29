@@ -11,7 +11,6 @@ import useImpactTotals from '../hooks/useImpactTotals.js';
 import { logoFor, campusFor } from '../assets/chapters/logos.js';
 import { chapterPhotos } from '../assets/photos.js';
 import Photo from '../components/ui/Photo.jsx';
-import Recruitment from '../components/sections/Recruitment.jsx';
 import { TOTALS } from '../data/stats.js';
 
 export default function Chapters() {
@@ -179,7 +178,10 @@ function ChapterDetail({ chapter }) {
         {chapter.isHQ && (
           <div className="container chapter-recruit" id="recruitment">
             <h2 className="section-title section-title--sm">Join headquarters</h2>
-            <Recruitment />
+            <p>U-M students can join headquarters through recruitment each semester.</p>
+            <Link to="/get-involved#recruitment" className="link-arrow">
+              Recruitment dates and how to apply <span className="arrow">→</span>
+            </Link>
           </div>
         )}
 
