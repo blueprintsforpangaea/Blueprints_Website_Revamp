@@ -20,7 +20,7 @@ export const ORG = {
 };
 
 // Single canonical donation destination — the live site's DONATE button.
-export const DONATE_URL = 'https://givebutter.com/b4p';
+export const DONATE_URL = 'https://gofund.me/b8012e8c7';
 
 export const SOCIALS = [
   { label: 'Instagram', handle: '@blueprints4pangaea', url: 'https://www.instagram.com/blueprints4pangaea/' },
