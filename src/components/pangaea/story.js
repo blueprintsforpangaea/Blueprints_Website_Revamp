@@ -17,13 +17,13 @@ const CAMPUS = {
   osu: { lat: 40.0067, lng: -83.0305, short: 'Ohio State', dy: 1 },
   usc: { lat: 34.0224, lng: -118.2851, short: 'USC' },
   washu: { lat: 38.6488, lng: -90.3108, short: 'WashU', dx: -1 },
-  'santa-clara': { lat: 37.3496, lng: -121.939, short: 'Santa Clara', dx: -1 },
   nyu: { lat: 40.7295, lng: -73.9965, short: 'NYU', dy: -1 },
   'miami-med': { lat: 25.79, lng: -80.21, short: 'Miami' },
   unomaha: { lat: 41.2587, lng: -96.0067, short: 'Nebraska Omaha', dx: -1 },
   rutgers: { lat: 40.5008, lng: -74.4474, short: 'Rutgers', dy: 1 },
   berkeley: { lat: 37.8719, lng: -122.2585, short: 'UC Berkeley', dx: -1, dy: -1 },
   'utah-med': { lat: 40.7708, lng: -111.8382, short: 'Utah Medicine', dy: -1 },
+  cornell: { lat: 42.4534, lng: -76.4735, short: 'Cornell', dy: -1 },
 };
 
 export const CHAPTER_PINS = CHAPTERS.filter((c) => CAMPUS[c.slug]).map((c) => ({

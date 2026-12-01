@@ -28,21 +28,22 @@ const US = (() => {
 })();
 
 // Which side of its dot each name sits on, so the Michigan, New
-// York, and Bay Area clusters don't overlap.
+// York, and Bay Area clusters don't overlap. NYU sits right so
+// Cornell can sit above its dot.
 const SIDE = {
   umich: 'left',
   msu: 'above',
   'wayne-state': 'right',
   osu: 'below',
-  nyu: 'above',
+  nyu: 'right',
   rutgers: 'below',
   berkeley: 'above-right',
-  'santa-clara': 'right',
   usc: 'right',
   washu: 'below',
   unomaha: 'left',
   'miami-med': 'left',
   'utah-med': 'above',
+  cornell: 'above',
 };
 
 const NAME = Object.fromEntries(CHAPTERS.map((c) => [c.slug, c]));
