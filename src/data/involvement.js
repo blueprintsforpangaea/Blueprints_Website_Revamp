@@ -72,7 +72,7 @@ export const PATHWAYS = [
     audience: 'everyone',
     title: 'Donate to headquarters',
     body:
-      'Give online through Givebutter. Blueprints for Pangaea is a 501\u2060(c)\u2060(3) nonprofit.',
+      'Give online through GoFundMe. Blueprints for Pangaea is a 501\u2060(c)\u2060(3) nonprofit.',
     cta: 'Donate',
     to: '/donate',
   },

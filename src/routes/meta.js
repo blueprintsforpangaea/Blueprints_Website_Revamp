@@ -46,7 +46,7 @@ const ROUTES = {
   },
   '/donate': {
     title: `Donate — ${SUFFIX}`,
-    description: `Give online through Givebutter. ${ORG.name} is a ${ORG.taxStatus}, so gifts are tax-deductible.`,
+    description: `Give online through GoFundMe. ${ORG.name} is a ${ORG.taxStatus}, so gifts are tax-deductible.`,
   },
 };
 

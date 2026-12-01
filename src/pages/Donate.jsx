@@ -25,11 +25,9 @@ export default function Donate() {
 
   const chosen = custom ? Number(custom) : amount;
   const valid = Number.isFinite(chosen) && chosen > 0;
-  // Givebutter accepts an `amount` param, but only pre-selects values
-  // already configured on the campaign — a custom amount won't carry.
-  // So we pass it along and let checkout confirm, rather than
-  // promising the figure survives the handoff.
-  const href = valid ? `${DONATE_URL}?amount=${chosen}` : DONATE_URL;
+  // GoFundMe links can't pre-fill an amount, so the donor re-enters it
+  // on GoFundMe's checkout; the picker just helps them decide.
+  const href = DONATE_URL;
 
   return (
     <article>
@@ -58,7 +56,7 @@ export default function Donate() {
           <Reveal as="div" className="donate-card">
             <h2 className="donate-card__title">Choose an amount</h2>
             <p className="muted small">
-              Payments go through Givebutter.
+              Payments go through GoFundMe.
             </p>
 
             <div className="donate-amounts">
@@ -99,8 +97,8 @@ export default function Donate() {
             </a>
 
             <p className="donate-card__fine">
-              {valid && `You’ll confirm your $${chosen} gift on the next page. `}
-              Donations are tax-deductible to the extent allowed by law. Givebutter will email your
+              {valid && `Enter $${chosen} on the next page. `}
+              Donations are tax-deductible to the extent allowed by law. GoFundMe will email your
               receipt.
             </p>
           </Reveal>
