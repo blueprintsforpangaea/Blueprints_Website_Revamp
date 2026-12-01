@@ -4,13 +4,13 @@ import osu from './osu.png';
 import wayneState from './wayne-state.png';
 import usc from './usc.png';
 import washu from './washu.png';
-import santaClara from './santa-clara.png';
 import nyu from './nyu.png';
 import miamiMed from './miami-med.png';
 import unomaha from './unomaha.png';
 import rutgers from './rutgers.png';
 import berkeley from './berkeley.png';
 import utahMed from './utah-med.png';
+import cornell from './cornell.png';
 
 // Slug -> university seal. Kept out of src/data/chapters.js so that
 // module stays pure, serializable data that Node can import directly
@@ -22,7 +22,6 @@ export const CHAPTER_LOGOS = {
   'wayne-state': wayneState,
   'usc': usc,
   'washu': washu,
-  'santa-clara': santaClara,
   'nyu': nyu,
   'miami-med': miamiMed,
   'unomaha': unomaha,
@@ -31,6 +30,8 @@ export const CHAPTER_LOGOS = {
   'berkeley': berkeley,
   // University of Utah seal from Wikimedia Commons.
   'utah-med': utahMed,
+  // Cornell seal from Wikimedia Commons (public domain).
+  cornell,
 };
 
 export const logoFor = (slug) => CHAPTER_LOGOS[slug];

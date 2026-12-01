@@ -18,6 +18,8 @@ export default function Chapters() {
 
   // Greater New Jersey became the Rutgers chapter; keep old links working.
   if (chapterSlug === 'greater-nj') return <Navigate to="/chapters/rutgers" replace />;
+  // Santa Clara was offboarded in spring 2026.
+  if (chapterSlug === 'santa-clara') return <Navigate to="/chapters" replace />;
 
   if (chapterSlug) {
     const chapter = CHAPTERS.find((c) => c.slug === chapterSlug);

@@ -5,10 +5,12 @@
 // blueprintsforpangaea.org (rechecked Oct. 2026). Blurbs keep each
 // page's facts in plainer wording.
 // A chapter lead is listed only where that page names one with a
-// title. UC Berkeley (2025) and the University of Utah School of
-// Medicine (2026, added per Rohan Nov. 2026) have no page yet, so
-// they carry only their name, city, and year; their email is
-// headquarters'.
+// title. UC Berkeley (2025), the University of Utah School of
+// Medicine (2026, added per Rohan Nov. 2026), and Cornell (2026,
+// added per the team Dec. 2026) have no page yet, so they carry
+// only their name, city, and year; their email is headquarters'.
+// Santa Clara was offboarded in spring 2026 and removed (Dec. 2026);
+// its old /chapters/santa-clara link redirects to /chapters.
 //
 // Note: the Greater New Jersey chapter is now affiliated with
 // Rutgers and goes by Rutgers (per the team, Oct. 2026); its old
@@ -119,19 +121,6 @@ export const CHAPTERS = [
       'The WashU chapter is actively building partnerships with hospitals and clinics to secure its first shipment agreement.',
   },
   {
-    slug: 'santa-clara',
-    name: 'Santa Clara University',
-    location: 'Santa Clara, CA',
-    since: 2023,
-    members: '~20',
-    lead: 'Senit Ghile, President',
-    email: 'blueprintsforpangaea.scu@gmail.com',
-    instagram: 'blueprints4pangaea_scu',
-    blurb:
-      'The Santa Clara chapter works on access to healthcare in Santa Clara and nearby communities.',
-    partners: ['MedCycle'],
-  },
-  {
     slug: 'nyu',
     name: 'New York University',
     location: 'New York, NY',
@@ -173,6 +162,13 @@ export const CHAPTERS = [
     slug: 'utah-med',
     name: 'University of Utah School of Medicine',
     location: 'Salt Lake City, UT',
+    since: 2026,
+    email: 'contact@b4pglobal.org',
+  },
+  {
+    slug: 'cornell',
+    name: 'Cornell University',
+    location: 'Ithaca, NY',
     since: 2026,
     email: 'contact@b4pglobal.org',
   },
