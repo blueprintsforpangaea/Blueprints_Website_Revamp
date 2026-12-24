@@ -41,8 +41,7 @@ export const RECRUITMENT = {
     { name: 'Mass Meeting', date: 'Jan. 21', time: '6–7 PM', place: 'Forum Hall' },
     { name: 'Meet the Departments', date: 'TBA', required: true },
     { name: 'Application Workshop', date: 'Jan. 28', time: '6–7 PM', place: 'Zoom' },
-    { name: 'Applications due', date: 'TBA', deadline: true },
-    { name: 'Game Night', date: 'Feb. 2', time: '6–9 PM', place: 'Vandenberg Room, Michigan League' },
+    { name: 'Applications due', date: 'Jan. 29', deadline: true },
   ],
   announcement: {
     show: true,
