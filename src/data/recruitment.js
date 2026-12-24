@@ -6,6 +6,8 @@
 //   open     — true while applications are being accepted
 //   closedNote — shown in place of the apply button when open is false
 //   applyUrl — the application form (shown only while open)
+//   interestUrl — interest form for hearing about the next cycle
+//                (shown only while closed; leave '' to hide)
 //   events   — in date order; `required` marks must-attend events
 //   theme    — how this cycle looks:
 //                accent  'navy' | 'indigo' | 'blue' (brand colors only)
@@ -21,6 +23,7 @@ export const RECRUITMENT = {
   open: false,
   closedNote: 'Recruitment is closed for FA26. Come back during WN27.',
   applyUrl: '',
+  interestUrl: 'https://forms.gle/XHo8HhbtSmkMmLqw8',
   eligibility: 'Open to University of Michigan students only.',
   theme: {
     accent: 'navy',

@@ -17,7 +17,14 @@ export default function Recruitment() {
               Apply now
             </a>
           ) : (
-            <p className="recruit__status">{RECRUITMENT.closedNote}</p>
+            <>
+              <p className="recruit__status">{RECRUITMENT.closedNote}</p>
+              {RECRUITMENT.interestUrl && (
+                <a href={RECRUITMENT.interestUrl} target="_blank" rel="noreferrer" className="btn btn--light">
+                  Fill out the interest form
+                </a>
+              )}
+            </>
           )}
           {RECRUITMENT.eligibility && <p className="recruit__foot">{RECRUITMENT.eligibility}</p>}
         </div>
