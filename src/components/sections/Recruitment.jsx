@@ -35,6 +35,7 @@ export default function Recruitment() {
           label="Recruitment photo coming soon"
         />
       </div>
+      {RECRUITMENT.events.length > 0 && (
       <ol className="recruit__events">
         {RECRUITMENT.events.map((e) => (
           <li key={e.name} className={`recruit__event ${e.deadline ? 'recruit__event--due' : ''}`}>
@@ -50,6 +51,7 @@ export default function Recruitment() {
           </li>
         ))}
       </ol>
+      )}
     </Reveal>
   );
 }
