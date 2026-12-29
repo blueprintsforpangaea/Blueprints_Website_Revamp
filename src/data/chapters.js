@@ -40,7 +40,7 @@ export const CHAPTERS = [
     location: 'Ann Arbor, MI',
     since: 2013,
     isHQ: true,
-    lead: 'Aakash Gummidela, Chief Executive Officer',
+    lead: 'Sahran Hassan, Chief Executive Officer',
     email: 'contact@b4pglobal.org',
     blurb:
       'Our founding chapter and national headquarters. The team here runs the Ann Arbor warehouse and supports the other chapters.',
