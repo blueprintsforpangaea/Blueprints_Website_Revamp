@@ -1,38 +1,37 @@
 // ============================================================
-// National leadership, verbatim from /hq-executive-team.
-//
-// Note: the About Us page lists a different CEO (Stephanie Chan).
-// /hq-executive-team is the current roster — it is the more
-// specific page and matches the present officer set.
+// National leadership, from the Winter 2027 tab of R-Roster (the
+// members sheet in the B4P Drive). Update this file when a new
+// semester's tab is added.
 // ============================================================
 
 export const C_SUITE = [
-  { name: 'Aakash Gummidela',     role: 'Chief Executive Officer' },
-  { name: 'Liya Berry',           role: 'Chief Operating Officer' },
-  { name: 'Rahul Nanwani',        role: 'Chief Financial Officer' },
-  { name: 'Rohan Kolli',          role: 'Chief Technology Officer' },
-  { name: 'Belinda Chang',        role: 'Chief Development Officer' },
-  { name: 'Katelyn Knickerbocker', role: 'Chief of Expansion' },
-  { name: 'Romel Patel',          role: 'Chief of Staff' },
+  { name: 'Sahran Hassan',   role: 'Chief Executive Officer' },
+  { name: 'Stacey Liu',      role: 'Chief Operating Officer' },
+  { name: 'Arnav Akhaury',   role: 'Chief Financial Officer' },
+  { name: 'Vishnav Ramesh',  role: 'Chief Technology Officer' },
+  { name: 'Yug Patel',       role: 'Chief Development Officer' },
+  { name: 'Aisha Tokovic',   role: 'Chief of Expansion' },
+  { name: 'Anjali Kakarla',  role: 'Chief of Staff' },
 ];
 
 export const VICE_PRESIDENTS = [
-  { name: 'Mia Zhong',    role: 'VP of Development' },
-  { name: 'Sahran Hassan', role: 'VP of Operations' },
-  { name: 'Farhan Ibrahim', role: 'VP of Finance' },
-  { name: 'Russell Day',  role: 'VP of Technology' },
-  { name: 'Sania Azhar',  role: 'VP of Expansion' },
-  { name: 'Amy Mui',      role: 'VP of Internal' },
+  { name: 'Daniel Su',           role: 'VP of Development' },
+  { name: 'Rajas Visal',         role: 'VP of Operations' },
+  { name: 'Ritvik Sampath',      role: 'VP of Finance' },
+  { name: 'Rhea Chokhalingam',   role: 'VP of Technology' },
+  { name: 'Aditya Chada',        role: 'VP of Expansion' },
+  { name: 'Gemma Galdon Ordas',  role: 'VP of Internal' },
 ];
 
 // Each expansion manager supports named chapters week to week.
 export const EXPANSION_MANAGERS = [
-  { name: 'Jia Anand',       role: 'Rutgers' },
-  { name: 'Timothy Jho',     role: 'Ohio State & WashU' },
-  { name: 'Aditya Chada',    role: 'U-Miami Medical' },
-  { name: 'Aisha Tokovic',   role: 'NYU & Nebraska Omaha' },
-  { name: 'Grisham Halapeti', role: 'USC & UC Berkeley' },
-  { name: 'Ajan Arora',      role: 'Wayne State & Michigan State' },
+  { name: 'Belinda Chang',   role: 'U-Miami Medical & Utah Medicine' },
+  { name: 'Timothy Jho',     role: 'Ohio State & USC' },
+  { name: 'LolaRose Song',   role: 'Michigan State & Penn' },
+  { name: 'Navya Yerrapu',   role: 'Wayne State & NYU' },
+  { name: 'Prisha Shah',     role: 'UVA' },
+  { name: 'Sonia Patel',     role: 'Cornell & Nebraska Omaha' },
+  { name: 'Sai Tallapally',  role: 'Rutgers & UC Berkeley' },
 ];
 
 export const BOARD = [
@@ -46,24 +45,22 @@ export const BOARD = [
   { name: 'Maya Nassif',    role: 'Director' },
 ];
 
-// Analysts at headquarters (Ann Arbor), from the fall 2026 roster
-// leadership sent. Names only. Members on a semester off (Divya
-// Balaji, Lexy Aguirre) are left off until they're back.
+// Analysts at headquarters (Ann Arbor), from the Winter 2027 tab of
+// R-Roster. Names only. Members on a semester off (Amy Mui, Ajan
+// Arora, Divya Balaji, Lexy Aguirre) are left off until they're back.
 export const SENIOR_ANALYSTS = [
-  'Philip Hadiwidjaja', 'Rishi Garigipati', 'Samaria Noel', 'Rajas Visal',
-  'Jacqueline Suarez', 'Lasya Kolli',
+  'Aakash Gummidela', 'Romel Patel', 'Liya Berry', 'Rahul Nanwani', 'Katelyn Knickerbocker',
+  'Rohan Kolli', 'Sania Azhar', 'Farhan Ibrahim', 'Russell Day', 'Mia Zhong',
+  'Philip Hadiwidjaja', 'Yusuf Halilovic', 'Missole Doe', 'Max Hampel', 'Devarshi Dalal',
+  'Rishi Garigipati', 'Samaria Noel', 'Jacqueline Suarez', 'Grisham Halapeti', 'Jia Anand',
+  'Lasya Kolli',
 ];
 
+// The roster also lists Navya Yerrapu, Prisha Shah, and Sai Tallapally
+// here; they appear once, as expansion managers.
 export const ANALYSTS = [
-  'Vishnav Ramesh', 'Stacey Liu', 'Yug Patel', 'LolaRose Song', 'Anjali Kakarla',
-  'Arnav Akhaury', 'Caleb Knickerbocker', 'Navya Yerrapu', 'Addison Richmond',
-  'Devarshi Dalal', 'Yusuf Halilovic', 'Missole Doe', 'Max Hampel', 'Ritvik Sampath',
-];
-
-export const NEW_ANALYSTS = [
-  'Ansh Khosa', 'Neel Bangera', 'Sonia Patel', 'Madi Ashmead', 'Prisha Shah',
-  'Rhea Chokhalingam', 'Daniel Su', 'Clinton Brenner', 'Gemma Galdon Ordas',
-  'Ayush Patel', 'Sai Tallapally',
+  'Caleb Knickerbocker', 'Addison Richmond', 'Ansh Khosa', 'Neel Bangera', 'Madi Ashmead',
+  'Clinton Brenner', 'Ayush Patel',
 ];
 
 // Shown as headshot grids under leadership; initials until a photo
@@ -71,7 +68,6 @@ export const NEW_ANALYSTS = [
 export const ANALYST_GROUPS = [
   { id: 'senior-analysts', title: 'Senior Analysts', names: SENIOR_ANALYSTS },
   { id: 'analysts', title: 'Analysts', names: ANALYSTS },
-  { id: 'new-analysts', title: 'New Analysts', names: NEW_ANALYSTS },
 ];
 
 // Grouped for rendering. Headshots live in src/assets/team (see
