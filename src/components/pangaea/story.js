@@ -9,14 +9,13 @@ import { CHAPTERS } from '../../data/chapters.js';
 import { DESTINATIONS, HQ } from '../../data/destinations.js';
 import { plateOf } from './plates.js';
 
-// Campus cities for the 13 chapters, keyed by chapters.js slug.
+// Campus cities for the 12 chapters, keyed by chapters.js slug.
 const CAMPUS = {
   umich: { lat: 42.2808, lng: -83.743, short: 'Michigan · HQ', dx: -1 },
   msu: { lat: 42.737, lng: -84.4839, short: 'Michigan State', dx: -1, dy: -1 },
   'wayne-state': { lat: 42.3591, lng: -83.0665, short: 'Wayne State', dy: -1 },
   osu: { lat: 40.0067, lng: -83.0305, short: 'Ohio State', dy: 1 },
   usc: { lat: 34.0224, lng: -118.2851, short: 'USC' },
-  washu: { lat: 38.6488, lng: -90.3108, short: 'WashU', dx: -1 },
   nyu: { lat: 40.7295, lng: -73.9965, short: 'NYU', dy: -1 },
   'miami-med': { lat: 25.79, lng: -80.21, short: 'Miami' },
   unomaha: { lat: 41.2587, lng: -96.0067, short: 'Nebraska Omaha', dx: -1 },

@@ -1,6 +1,6 @@
 
 // ============================================================
-// 13 active chapters. Every `since` year, member count, partner
+// 12 active chapters. Every `since` year, member count, partner
 // list, and contact below is taken from that chapter's own page on
 // blueprintsforpangaea.org (rechecked Oct. 2026). Blurbs keep each
 // page's facts in plainer wording.
@@ -10,7 +10,8 @@
 // added per the team Dec. 2026) have no page yet, so they carry
 // only their name, city, and year; their email is headquarters'.
 // Santa Clara was offboarded in spring 2026 and removed (Dec. 2026);
-// its old /chapters/santa-clara link redirects to /chapters.
+// its old /chapters/santa-clara link redirects to /chapters. WashU was
+// removed in Jan. 2027, per the team; /chapters/washu redirects too.
 //
 // Note: the Greater New Jersey chapter is now affiliated with
 // Rutgers and goes by Rutgers (per the team, Oct. 2026); its old
@@ -108,17 +109,6 @@ export const CHAPTERS = [
     highlight:
       'July 2025 Nigeria shipment: more than 60 pallets of medical supplies, PPE, and sanitary products valued at over $573,000.',
     partners: ['Keck Medicine of USC', 'Connect With Africa', 'Claris Health', 'Shelter Partnership'],
-  },
-  {
-    slug: 'washu',
-    name: 'Washington University in St. Louis',
-    location: 'St. Louis, MO',
-    since: 2022,
-    members: '~40',
-    email: 'b4pangaea@gmail.com',
-    instagram: 'b4p_washu',
-    blurb:
-      'The WashU chapter is actively building partnerships with hospitals and clinics to secure its first shipment agreement.',
   },
   {
     slug: 'nyu',

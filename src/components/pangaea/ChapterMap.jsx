@@ -39,7 +39,6 @@ const SIDE = {
   rutgers: 'below',
   berkeley: 'above-right',
   usc: 'right',
-  washu: 'below',
   unomaha: 'left',
   'miami-med': 'left',
   'utah-med': 'above',

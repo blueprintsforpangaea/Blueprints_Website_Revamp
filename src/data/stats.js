@@ -19,7 +19,7 @@
 //    University of Utah School of Medicine (2026) joined in
 //    Nov. 2026, per Rohan, making it 13. In Dec. 2026 Cornell
 //    was added and Santa Clara (offboarded spring 2026) removed,
-//    so it stays 13.
+//    so it stays 13. WashU was removed in Jan. 2027, making it 12.
 //    Rutgers is the former Greater New Jersey chapter (renamed
 //    after it gained Rutgers affiliation), not a 13th chapter.
 // ============================================================
@@ -36,7 +36,7 @@ export const TOTALS = {
   poundsShipped: 322_650,
   shipments: 164,
   countries: 15,
-  chapters: 13,
+  chapters: 12,
   members: 150,
   founded: 2013,
   // Project C.U.R.E. partnership, expanded winter 2017.
