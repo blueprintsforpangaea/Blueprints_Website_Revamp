@@ -3,7 +3,6 @@ import msu from './msu.png';
 import osu from './osu.png';
 import wayneState from './wayne-state.png';
 import usc from './usc.png';
-import washu from './washu.png';
 import nyu from './nyu.png';
 import miamiMed from './miami-med.png';
 import unomaha from './unomaha.png';
@@ -21,7 +20,6 @@ export const CHAPTER_LOGOS = {
   'osu': osu,
   'wayne-state': wayneState,
   'usc': usc,
-  'washu': washu,
   'nyu': nyu,
   'miami-med': miamiMed,
   'unomaha': unomaha,
